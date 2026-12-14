@@ -1,0 +1,1 @@
+للتثبيت اضغط كليك يمين على install-O365ProPlusRetail.cmd واختار run as administrator وبعد انتهاء التثبيت وللتفعيل اضغط كليك يمن على activate-O365ProPlusRetail.cmd واختار run as administrator ليتفعل الاوفيس

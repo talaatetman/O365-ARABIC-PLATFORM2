@@ -1,0 +1,1 @@
+In the Credential Manager > Windows Credentials > Generic Credentials look for the live account ID and password (your Microsoft Account) and remove it and restart the computer.

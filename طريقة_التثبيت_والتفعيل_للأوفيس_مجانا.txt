@@ -1,15 +1,18 @@
 لتثبيت كل برامج الاوفيس 365:
-ادخل المجلد O365ProPlusRetail 
-ثم اضغط كليك يمين على
-install-O365ProPlusRetail.cmd واختار run as administrator 
+ اضغط كليك يمين على
+install-O365ProPlusRetail-full.cmd واختار run as administrator 
 وبعد انتهاء التثبيت وللتفعيل اضغط كليك يمن على
 activate-O365ProPlusRetail.cmd واختار run as administrator 
 ليتفعل الاوفيس
 
 ###########لتثبيت وورد واكسل وباوربوينت فقط###########
-ادخل المجلد O365AppsBasicRetail 
-ثم اضغط كليك يمين على
-install-O365AppsBasicRetail.cmd واختار run as administrator 
+ اضغط كليك يمين على
+install-O365ProPlusRetail.cmd واختار run as administrator 
 وبعد انتهاء التثبيت وللتفعيل اضغط كليك يمن على
-activate-O365AppsBasicRetail.cmd واختار run as administrator 
+activate-O365ProPlusRetail.cmd واختار run as administrator 
 ليتفعل الاوفيس
+
+###########لتنزيل برامج الاوفيس على الجهاز وتثبيتها لاحقا بدون انترنت###########
+شغل الملف التالى
+download-O365ProPlusRetail.cmd
+وبعد انتهاء التنزيل يمكنك تثبيت الاوفيس من هذه الملفات بدون انترنت في اى وقت بنفس طريقة التثبيت اعلاه
